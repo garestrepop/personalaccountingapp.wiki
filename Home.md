@@ -17,6 +17,9 @@ Each transaction is an item, for example, a buy or pay you did.  You can create 
 
 **Database Diagram** 
 
+![image](https://github.com/garestrepop/personalaccountingapp/assets/25943162/6597cfba-82cd-41da-b954-b68c6b0cc790)
+
+
 
 
 
