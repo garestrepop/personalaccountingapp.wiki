@@ -1,4 +1,4 @@
-Welcome to the personalaccountingapp wiki!
+**Welcome to the personalaccountingapp wiki!**
 
 This application serve to manager personal accounting like a budget, incoming and expenses. 
 
