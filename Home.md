@@ -6,7 +6,7 @@ You can create a budget, to assign a start_date and an end_date, for example you
 After create a budget, you can create transactions, these can to be incoming or expenses.
 Each transaction is an item, for example, a buy or pay you did.  You can create items, these can reused to register others transactions.
 
-[Analisys](https://github.com/garestrepop/personalaccountingapp/wiki/Analysis)
+[Analisys](https://github.com/garestrepop/personalaccountingapp/wiki/Analysis) [Architecture](https://github.com/garestrepop/personalaccountingapp/wiki/Architecture)
 
 
 
