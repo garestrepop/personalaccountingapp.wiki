@@ -4,6 +4,8 @@ The application have the next architecture:
 
 ![image](https://github.com/garestrepop/personalaccountingapp/assets/25943162/6d1569d1-01db-42f8-829a-ed859db05ac9)
 
+_From: https://gustavopeiretti.com/package-structure-spring-boot/_
+
 The project structure is like this:
 
 1. In persistence\entity folder is:  All class to communicate with the database entities. Each class implements the Annotations @Entity, @Table, @Column of JPA Spring Data.
